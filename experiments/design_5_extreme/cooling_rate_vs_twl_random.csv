@@ -1,0 +1,6 @@
+placement_mode,design,cooling_rate,initial_twl,final_current_twl,final_best_twl,temperature_steps,attempted_moves,accepted_moves,moves_per_temperature
+random,design_5_extreme.txt,0.75,57729,19721,19721,81,1911600,1180015,23600
+random,design_5_extreme.txt,0.8,57197,19241,19241,104,2454400,1516631,23600
+random,design_5_extreme.txt,0.85,57631,19149,19149,143,3374800,2076991,23600
+random,design_5_extreme.txt,0.9,57450,18475,18475,220,5192000,3193348,23600
+random,design_5_extreme.txt,0.95,57917,18049,18049,451,10643600,6544107,23600

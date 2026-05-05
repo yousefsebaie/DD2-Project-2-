@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="100%" height="100%" fill="white"/>
+<text x="110" y="38" font-size="26" font-weight="700" font-family="serif">TWL over cooling rate</text>
+<text x="110" y="62" font-size="16" fill="#555" font-family="serif">design_3_large.txt - Rationale initial placement</text>
+<line x1="110" y1="610.00" x2="1160" y2="610.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="98" y="615.00" text-anchor="end" font-size="14" fill="#555" font-family="serif">6133</text>
+<line x1="110" y1="499.89" x2="1160" y2="499.89" stroke="#e7e7e7" stroke-width="1"/>
+<text x="98" y="504.89" text-anchor="end" font-size="14" fill="#555" font-family="serif">6517</text>
+<line x1="110" y1="390.06" x2="1160" y2="390.06" stroke="#e7e7e7" stroke-width="1"/>
+<text x="98" y="395.06" text-anchor="end" font-size="14" fill="#555" font-family="serif">6900</text>
+<line x1="110" y1="279.94" x2="1160" y2="279.94" stroke="#e7e7e7" stroke-width="1"/>
+<text x="98" y="284.94" text-anchor="end" font-size="14" fill="#555" font-family="serif">7284</text>
+<line x1="110" y1="170.11" x2="1160" y2="170.11" stroke="#e7e7e7" stroke-width="1"/>
+<text x="98" y="175.11" text-anchor="end" font-size="14" fill="#555" font-family="serif">7667</text>
+<line x1="110" y1="60.00" x2="1160" y2="60.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="98" y="65.00" text-anchor="end" font-size="14" fill="#555" font-family="serif">8051</text>
+<line x1="110.00" y1="60" x2="110.00" y2="610" stroke="#efefef" stroke-width="1"/>
+<text x="110.00" y="638" text-anchor="middle" font-size="14" fill="#555" font-family="serif">0.75</text>
+<line x1="372.50" y1="60" x2="372.50" y2="610" stroke="#efefef" stroke-width="1"/>
+<text x="372.50" y="638" text-anchor="middle" font-size="14" fill="#555" font-family="serif">0.80</text>
+<line x1="635.00" y1="60" x2="635.00" y2="610" stroke="#efefef" stroke-width="1"/>
+<text x="635.00" y="638" text-anchor="middle" font-size="14" fill="#555" font-family="serif">0.85</text>
+<line x1="897.50" y1="60" x2="897.50" y2="610" stroke="#efefef" stroke-width="1"/>
+<text x="897.50" y="638" text-anchor="middle" font-size="14" fill="#555" font-family="serif">0.90</text>
+<line x1="1160.00" y1="60" x2="1160.00" y2="610" stroke="#efefef" stroke-width="1"/>
+<text x="1160.00" y="638" text-anchor="middle" font-size="14" fill="#555" font-family="serif">0.95</text>
+<rect x="110" y="60" width="1050" height="550" fill="none" stroke="#d0d0d0" stroke-width="1.2"/>
+<polyline fill="none" stroke="#b8b0a8" stroke-width="2.5" points="110.00,60.00 372.50,60.00 635.00,60.00 897.50,60.00 1160.00,60.00"/>
+<polyline fill="none" stroke="#3b6ea5" stroke-width="3" points="110.00,484.97 372.50,507.34 635.00,533.15 897.50,550.93 1160.00,610.00"/>
+<circle cx="110.00" cy="60.00" r="4" fill="#b8b0a8"/>
+<circle cx="110.00" cy="484.97" r="4" fill="#3b6ea5"/>
+<circle cx="372.50" cy="60.00" r="4" fill="#b8b0a8"/>
+<circle cx="372.50" cy="507.34" r="4" fill="#3b6ea5"/>
+<circle cx="635.00" cy="60.00" r="4" fill="#b8b0a8"/>
+<circle cx="635.00" cy="533.15" r="4" fill="#3b6ea5"/>
+<circle cx="897.50" cy="60.00" r="4" fill="#b8b0a8"/>
+<circle cx="897.50" cy="550.93" r="4" fill="#3b6ea5"/>
+<circle cx="1160.00" cy="60.00" r="4" fill="#b8b0a8"/>
+<circle cx="1160.00" cy="610.00" r="4" fill="#3b6ea5"/>
+<line x1="870" y1="82" x2="950" y2="82" stroke="#b8b0a8" stroke-width="2.5"/>
+<text x="965" y="87" font-size="16" fill="#666" font-family="serif">Initial TWL</text>
+<line x1="870" y1="110" x2="950" y2="110" stroke="#3b6ea5" stroke-width="3"/>
+<text x="965" y="115" font-size="16" fill="#666" font-family="serif">Final best TWL</text>
+<text x="635.0" y="672" text-anchor="middle" font-size="18" font-family="serif">Cooling rate</text>
+<text x="28" y="335.0" text-anchor="middle" font-size="18" font-family="serif" transform="rotate(-90 28 335.0)">TWL</text>
+</svg>

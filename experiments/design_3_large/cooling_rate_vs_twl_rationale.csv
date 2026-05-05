@@ -1,0 +1,6 @@
+placement_mode,design,cooling_rate,initial_twl,final_current_twl,final_best_twl,temperature_steps,attempted_moves,accepted_moves,moves_per_temperature
+rationale,design_3_large.txt,0.75,8051,6569,6569,78,748800,415587,9600
+rationale,design_3_large.txt,0.8,8051,6491,6491,100,960000,533970,9600
+rationale,design_3_large.txt,0.85,8051,6401,6401,137,1315200,730579,9600
+rationale,design_3_large.txt,0.9,8051,6339,6339,211,2025600,1122544,9600
+rationale,design_3_large.txt,0.95,8051,6133,6133,434,4166400,2298664,9600

@@ -1,0 +1,6 @@
+placement_mode,design,cooling_rate,initial_twl,final_current_twl,final_best_twl,temperature_steps,attempted_moves,accepted_moves,moves_per_temperature
+random,design_2_medium.txt,0.75,13799,3806,3806,76,425600,254998,5600
+random,design_2_medium.txt,0.8,13506,3676,3676,97,543200,327040,5600
+random,design_2_medium.txt,0.85,13455,3619,3619,134,750400,448027,5600
+random,design_2_medium.txt,0.9,13732,3515,3515,206,1153600,688691,5600
+random,design_2_medium.txt,0.95,12855,3481,3481,422,2363200,1403344,5600

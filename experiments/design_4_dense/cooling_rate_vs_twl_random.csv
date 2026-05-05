@@ -1,0 +1,6 @@
+placement_mode,design,cooling_rate,initial_twl,final_current_twl,final_best_twl,temperature_steps,attempted_moves,accepted_moves,moves_per_temperature
+random,design_4_dense.txt,0.75,39587,11754,11754,80,1248000,759116,15600
+random,design_4_dense.txt,0.8,39870,11834,11834,102,1591200,975021,15600
+random,design_4_dense.txt,0.85,39340,11473,11473,140,2184000,1333001,15600
+random,design_4_dense.txt,0.9,40110,11271,11271,216,3369600,2053959,15600
+random,design_4_dense.txt,0.95,40388,11003,11003,444,6926400,4208470,15600

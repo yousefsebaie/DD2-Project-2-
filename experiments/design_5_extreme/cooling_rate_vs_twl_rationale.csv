@@ -1,0 +1,6 @@
+placement_mode,design,cooling_rate,initial_twl,final_current_twl,final_best_twl,temperature_steps,attempted_moves,accepted_moves,moves_per_temperature
+rationale,design_5_extreme.txt,0.75,24781,19429,19429,81,1911600,1112485,23600
+rationale,design_5_extreme.txt,0.8,24781,19232,19232,104,2454400,1430487,23600
+rationale,design_5_extreme.txt,0.85,24781,18814,18814,143,3374800,1957438,23600
+rationale,design_5_extreme.txt,0.9,24781,18610,18610,220,5192000,3010837,23600
+rationale,design_5_extreme.txt,0.95,24781,17980,17980,451,10643600,6163684,23600

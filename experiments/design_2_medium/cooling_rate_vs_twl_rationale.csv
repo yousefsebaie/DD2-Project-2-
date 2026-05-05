@@ -1,0 +1,6 @@
+placement_mode,design,cooling_rate,initial_twl,final_current_twl,final_best_twl,temperature_steps,attempted_moves,accepted_moves,moves_per_temperature
+rationale,design_2_medium.txt,0.75,4293,3757,3757,76,425600,232600,5600
+rationale,design_2_medium.txt,0.8,4293,3664,3664,97,543200,298813,5600
+rationale,design_2_medium.txt,0.85,4293,3606,3606,134,750400,409294,5600
+rationale,design_2_medium.txt,0.9,4293,3503,3503,206,1153600,628495,5600
+rationale,design_2_medium.txt,0.95,4293,3449,3449,422,2363200,1286084,5600
